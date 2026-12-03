@@ -1,0 +1,26 @@
+# Lysosomal Enzyme Analysis: GAA (Acid Alpha-Glucosidase)
+
+* **Gene Symbol**: GAA
+* **Enzyme Name**: Acid alpha-glucosidase
+* **NCBI Protein Accession**: [NP_000143.2](https://www.ncbi.nlm.nih.gov/protein/NP_000143.2)
+
+## Function Description
+Acid alpha-glucosidase (GAA) is a vital lysosomal glycoside hydrolase that cleaves alpha-1,4 and alpha-1,6 
+glycosidic bonds in glycogen, converting it into free glucose inside the lysosomal compartment. Deficiencies in GAA lead to lysosomal glycogen storage accumulation, causing Pompe disease.
+
+## Summary of Results
+* **Protein Length**: 952 amino acids
+* **Motifs Found**: Multiple potential N-glycosylation motifs distributed along the sequence.
+
+
+## Answers to Lab Questions
+1. **Substrate**: Breaks down complex glycogen into glucose inside lysosomes.
+2. **Length & Composition**: 952 amino acids total, enriched in common residues like leucine, alanine, and serine.
+3. **Glycosylation Motifs**: Several motifs identified, important for proper folding and trafficking.
+4. **Significance of Motifs**: Sequence motifs indicate potential sites for glycan addition (such as mannose-6-phosphate targeting tags), 
+though sequence analysis alone does not confirm biological attachment or enzyme activity.
+5. **Cellular Consequence**: Enzyme dysfunction causes massive glycogen engorgement inside lysosomes, leading to cellular toxicity and Pompe disease pathology.
+
+## References
+* NCBI Protein Database: https://www.ncbi.nlm.nih.gov/protein/
+* MedlinePlus Genetics: GAA gene overview.
